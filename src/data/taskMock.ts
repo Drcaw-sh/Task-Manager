@@ -1,0 +1,95 @@
+import type { Task } from "../types/task";
+
+export const tasks: Task[] = [
+    {
+        id: "task-1",
+        projectId: "project-1",
+        title: "Create homepage wireframe",
+        description: "Design the initial wireframe for the new homepage.",
+        columnId: "column-3",
+        priority: "high",
+        assigneeId: "user-1",
+        startDate: "2026-08-01",
+        dueDate: "2026-08-08",
+        labelIds: ["label-2"],
+        dependencies: []
+    },
+    {
+        id: "task-2",
+        projectId: "project-1",
+        title: "Implement navbar",
+        description: "Build the responsive navigtion bar.",
+        columnId: "column-2",
+        priority: "low",
+        assigneeId: "user-2",
+        startDate: "2026-08-08",
+        dueDate: "2026-08-12",
+        labelIds: ["label-2", "label-3"],
+        dependencies:["task-1"],
+    },
+    {
+        id: "task-3",
+        projectId: "project-1",
+        title: "Fix mobile layout",
+        description: "Fix responsive issues on mobile screen sizes.",
+        columnId: "column-1",
+        priority: "high",
+        assigneeId: "user-1",
+        startDate: "2026-08-12",
+        dueDate: "2026-08-15",
+        labelIds: ["label-1","label-2"],
+        dependencies: ["task-2"]
+    },
+    {
+        id: "task-4",
+        projectId: "project-2",
+        title: "Define app requirements",
+        description: "Collect and document the main requirements of the mobile app",
+        columnId: "column-3",
+        priority: "high",
+        assigneeId: "user-3",
+        startDate: "2026-08-05",
+        dueDate: "2026-08-10",
+        labelIds: ["label-4"],
+        dependencies: []
+    },
+    {
+        id: "task-5",
+        projectId: "project-2",
+        title: "Create login screen",
+        description: "Design the login and registration screens.",
+        columnId: "column-2",
+        priority: "medium",
+        assigneeId: "user-2",
+        startDate: "2026-08-10",
+        dueDate: "2026-08-25",
+        labelIds: ["label-3"],
+        dependencies: ["task-4"]
+    },
+    {
+        id: "task-6",
+        projectId: "project-3",
+        title: "Prepare campain assets",
+        description: "Prepare social media images and campiagn materials.",
+        columnId: "column-1",
+        priority: "medium",
+        assigneeId: "user-3",
+        startDate: "2026-08-09",
+        dueDate: "2026-08-18",
+        labelIds: ["label-3"],
+        dependencies: []
+    },
+    {
+        id: "task-7",
+        projectId: "project-3",
+        title: "Write campaign copy",
+        description: "Write the copy for sicial media and email compaigns.",
+        columnId: "column-2",
+        priority: "high",
+        assigneeId: "user-3",
+        startDate: "2026-08-18",
+        dueDate: "2026-08-20",
+        labelIds: ["label-4"],
+        dependencies: ["task-6"]
+    }
+]
